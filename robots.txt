@@ -1,5 +1,19 @@
 User-agent: *
 Allow: /
-Disallow: /api/
 
-Sitemap: https://obdcheck.cardeskus.com/sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://www.cardeskus.com/sitemap.xml
