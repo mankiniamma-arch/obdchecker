@@ -1,15 +1,51 @@
 {
-  "name": "Dashboard Light & OBD Checker — CarDesk US",
-  "short_name": "OBD Checker",
-  "description": "Free instant US dashboard warning light and OBD-II code checker with safety badges, $0 quick checks, and US repair cost estimates.",
+  "name": "CarDesk US — 5 Free & AI Automotive Tools for U.S. Drivers",
+  "short_name": "CarDesk US",
+  "description": "All-in-one AI automotive suite for U.S. drivers across all 50 states + Washington, D.C. — Parking & Camera Ticket Appeal Assistant, BuyerCheck AI Used Car & NHTSA VIN Checker, Dashboard Light & OBD-II Checker, Free Toll & DMV Scam Checker, and Gas Receipt & MPG Tracker.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#040611",
-  "theme_color": "#040611",
+  "background_color": "#050714",
+  "theme_color": "#050714",
   "orientation": "portrait-primary",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["auto", "utilities", "finance", "productivity", "security"],
+  "shortcuts": [
+    {
+      "name": "Ticket Appeal AI",
+      "short_name": "Ticket AI",
+      "description": "Free 30-sec U.S. parking & camera ticket dismissal checker",
+      "url": "/#ticket-ai"
+    },
+    {
+      "name": "Used Car BuyerCheck",
+      "short_name": "BuyerCheck",
+      "description": "Free AI used-car scam scanner & official NHTSA VIN check",
+      "url": "/#buyercheck"
+    },
+    {
+      "name": "Dashboard Light & OBD Checker",
+      "short_name": "OBD Check",
+      "description": "Instant RED/YELLOW/GREEN safety verdict & US repair cost",
+      "url": "/#obdcheck"
+    },
+    {
+      "name": "Toll & DMV Scam Checker",
+      "short_name": "ScamCheck",
+      "description": "Verify SunPass, E-ZPass & DMV texts in 2 seconds",
+      "url": "/#scamcheck"
+    },
+    {
+      "name": "Gas Receipt & MPG Tracker",
+      "short_name": "Gas Track",
+      "description": "2-sec AI receipt scan, real MPG & IRS gig tax estimates",
+      "url": "/#gas-tracker"
+    }
+  ],
   "icons": [
     {
-      "src": "./favicon.svg",
+      "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Cdefs%3E%3ClinearGradient%20id='g'%20x1='0%25'%20y1='0%25'%20x2='100%25'%20y2='0%25'%3E%3Cstop%20offset='0%25'%20stop-color='%2338f6ff'/%3E%3Cstop%20offset='50%25'%20stop-color='%238b5cf6'/%3E%3Cstop%20offset='100%25'%20stop-color='%23ff2ae6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20x='4'%20y='4'%20width='92'%20height='92'%20rx='24'%20fill='%23050714'%20stroke='url(%23g)'%20stroke-width='4'/%3E%3Cpath%20d='M24%2046%20L31%2032%20Q50%2028.5%2069%2032%20L76%2046'%20fill='none'%20stroke='url(%23g)'%20stroke-width='3.5'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3Cpath%20d='M17%2054%20C17%2048%2021%2046%2027%2046%20L73%2046%20C79%2046%2083%2048%2083%2054%20L83%2062%20C83%2066%2080%2068%2075%2068%20L25%2068%20C20%2068%2017%2066%2017%2062%20Z'%20fill='none'%20stroke='url(%23g)'%20stroke-width='3.5'%20stroke-linejoin='round'/%3E%3Cpolygon%20points='23,54%2034,55.5%2033,59.5%2023,58.5'%20fill='%2338f6ff'/%3E%3Cpolygon%20points='77,54%2066,55.5%2067,59.5%2077,58.5'%20fill='%23ff2ae6'/%3E%3Crect%20x='39'%20y='56'%20width='22'%20height='7'%20rx='3'%20fill='none'%20stroke='url(%23g)'%20stroke-width='2.8'/%3E%3Cpath%20d='M23%2068%20V73%20C23%2075%2024.5%2076%2026.5%2076%20H33.5%20C35.5%2076%2037%2075%2037%2073%20V68'%20fill='none'%20stroke='%2338f6ff'%20stroke-width='3'%20stroke-linecap='round'/%3E%3Cpath%20d='M63%2068%20V73%20C63%2075%2064.5%2076%2066.5%2076%20H73.5%20C75.5%2076%2077%2075%2077%2073%20V68'%20fill='none'%20stroke='%23ff2ae6'%20stroke-width='3'%20stroke-linecap='round'/%3E%3C/svg%3E",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
