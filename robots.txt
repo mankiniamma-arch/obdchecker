@@ -16,4 +16,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://www.cardeskus.com/sitemap.xml
+Sitemap: https://obdcheck.cardeskus.com/sitemap.xml
