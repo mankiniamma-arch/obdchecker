@@ -3,9 +3,9 @@
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.cardeskus.com/</loc>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.cardeskus.com/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.cardeskus.com/" />
+    <loc>https://obdcheck.cardeskus.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://obdcheck.cardeskus.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://obdcheck.cardeskus.com/" />
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
