@@ -1,12 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-TS51WETC99"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#050714">
@@ -20,9 +14,9 @@
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large">
 
   <!-- Canonical & US Geo-Targeting -->
-  <link rel="canonical" href="https://obdcheck.cardeskus.com/">
-  <link rel="alternate" hreflang="en-US" href="https://obdcheck.cardeskus.com/">
-  <link rel="alternate" hreflang="x-default" href="https://obdcheck.cardeskus.com/">
+  <link rel="canonical" href="https://obdchecker.cardeskus.com/">
+  <link rel="alternate" hreflang="en-US" href="https://obdchecker.cardeskus.com/">
+  <link rel="alternate" hreflang="x-default" href="https://obdchecker.cardeskus.com/">
 
   <!-- Open Graph / Social Sharing (Facebook, WhatsApp, Reddit, LinkedIn) -->
   <meta property="og:type" content="website">
@@ -30,7 +24,7 @@
   <meta property="og:site_name" content="CarDesk US">
   <meta property="og:title" content="Free OBD-II Code &amp; Dashboard Light Checker — Instant Fix &amp; US Repair Cost">
   <meta property="og:description" content="Snap a dash light or enter any OBD-II code for an instant RED/YELLOW/GREEN safety verdict, $0 quick check, and realistic US repair cost. No login required.">
-  <meta property="og:url" content="https://obdcheck.cardeskus.com/">
+  <meta property="og:url" content="https://obdchecker.cardeskus.com/">
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary">
@@ -50,6 +44,77 @@
   <!-- Stylesheet -->
   <link rel="stylesheet" href="./styles.css">
 
+  <!-- Bottom Cross-Site SEO Navigation Button Styles (Zero Impact on Existing Design) -->
+  <style>
+    .tools-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .badge-violet {
+      background: rgba(139, 92, 246, 0.16);
+      color: #c4b5fd;
+      border: 1px solid rgba(139, 92, 246, 0.38);
+    }
+    .eco-nav-wrap {
+      margin-bottom: 22px;
+      padding: 18px 16px;
+      border-radius: 16px;
+      background: rgba(11, 16, 36, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .eco-nav-title {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--neon-cyan);
+      margin-bottom: 12px;
+    }
+    .eco-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .eco-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 16px;
+      min-height: 40px;
+      border-radius: 10px;
+      background: rgba(19, 26, 52, 0.88);
+      border: 1px solid rgba(56, 246, 255, 0.28);
+      color: #f8fafc;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: transform 0.16s ease, border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+    .eco-btn:hover {
+      border-color: var(--neon-cyan);
+      background: rgba(56, 246, 255, 0.14);
+      box-shadow: 0 0 18px rgba(56, 246, 255, 0.2);
+      transform: translateY(-1px);
+    }
+    .eco-btn-hub {
+      border-color: rgba(255, 42, 230, 0.45);
+      background: linear-gradient(125deg, rgba(56, 246, 255, 0.14), rgba(255, 42, 230, 0.16));
+    }
+    .eco-btn-hub:hover {
+      border-color: var(--neon-mag);
+      box-shadow: 0 0 20px rgba(255, 42, 230, 0.28);
+    }
+    @media (max-width: 960px) {
+      .tools-grid {
+        grid-template-columns: 1fr;
+      }
+      .eco-btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+
   <!-- Structured Data: Organization + WebSite (SearchAction) + WebApplication + FAQPage -->
   <script type="application/ld+json">
   {
@@ -60,12 +125,20 @@
         "@id": "https://cardeskus.com/#organization",
         "name": "CarDesk US",
         "legalName": "MANKINAMMA TECHNOLOGY PRIVATE LIMITED",
-        "url": "https://cardeskus.com"
+        "url": "https://cardeskus.com/",
+        "sameAs": [
+          "https://cardeskus.com/",
+          "https://obdchecker.cardeskus.com/",
+          "https://scamcheck.cardeskus.com/",
+          "https://buyercheck.cardeskus.com/",
+          "https://gas.cardeskus.com/",
+          "https://ticket.cardeskus.com/"
+        ]
       },
       {
         "@type": "WebSite",
-        "@id": "https://obdcheck.cardeskus.com/#website",
-        "url": "https://obdcheck.cardeskus.com/",
+        "@id": "https://obdchecker.cardeskus.com/#website",
+        "url": "https://obdchecker.cardeskus.com/",
         "name": "CarDesk US — Dashboard Light & OBD Checker",
         "inLanguage": "en-US",
         "publisher": {
@@ -75,17 +148,17 @@
           "@type": "SearchAction",
           "target": {
             "@type": "EntryPoint",
-            "urlTemplate": "https://obdcheck.cardeskus.com/?code={search_term_string}"
+            "urlTemplate": "https://obdchecker.cardeskus.com/?code={search_term_string}"
           },
           "query-input": "required name=search_term_string"
         }
       },
       {
         "@type": "WebApplication",
-        "@id": "https://obdcheck.cardeskus.com/#webapp",
+        "@id": "https://obdchecker.cardeskus.com/#webapp",
         "name": "Dashboard Light & OBD Checker",
         "alternateName": "CarDesk US OBD-II Code & Warning Light Checker",
-        "url": "https://obdcheck.cardeskus.com/",
+        "url": "https://obdchecker.cardeskus.com/",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "All",
         "inLanguage": "en-US",
@@ -111,7 +184,7 @@
       },
       {
         "@type": "FAQPage",
-        "@id": "https://obdcheck.cardeskus.com/#faq",
+        "@id": "https://obdchecker.cardeskus.com/#faq",
         "mainEntity": [
           {
             "@type": "Question",
@@ -251,7 +324,7 @@
         <a href="#scannerCard" class="nav-link">OBD Scanner</a>
         <a href="#moreToolsSection" class="nav-link">CarDesk Tools</a>
         <a href="#faqSection" class="nav-link">US Driver FAQ</a>
-        <a id="navTicketLink" href="https://cardeskus.com/ticket-helper" class="nav-link nav-link-accent">Ticket AI &rarr;</a>
+        <a id="navTicketLink" href="https://ticket.cardeskus.com" class="nav-link nav-link-accent">Ticket AI &rarr;</a>
       </nav>
 
       <button type="button" id="installAppBtn" class="nav-install-btn">
@@ -467,7 +540,7 @@
       </article>
 
       <!-- Smart Funnel CTA -->
-      <a id="funnelCtaLink" href="https://cardeskus.com/car-buyer-check" class="funnel-cta">
+      <a id="funnelCtaLink" href="https://buyercheck.cardeskus.com" class="funnel-cta">
         <div class="funnel-copy">
           Repair costing too much or inspecting a used car?
           <strong>Run our Car Buyer VIN &amp; Doc Audit</strong>
@@ -497,18 +570,25 @@
           <span class="tool-link-label">Open Scanner &rarr;</span>
         </a>
 
-        <a id="toolTicketLink" href="https://cardeskus.com/ticket-helper" class="tool-card">
+        <a id="toolBuyerLink" href="https://buyercheck.cardeskus.com" class="tool-card">
+          <div class="tool-badge badge-green">Used Car Audit</div>
+          <h3>Car Buyer VIN &amp; Scam Check</h3>
+          <p>Screen listings with AI and verify VINs via official US NHTSA records before buying.</p>
+          <span class="tool-link-label">Run BuyerCheck &rarr;</span>
+        </a>
+
+        <a id="toolGasLink" href="https://gas.cardeskus.com" class="tool-card">
+          <div class="tool-badge badge-violet">Fuel &amp; IRS Tax</div>
+          <h3>Gas Receipt &amp; MPG Tracker</h3>
+          <p>Snap gas receipts for instant spend tracking, real MPG, and IRS gig tax estimates.</p>
+          <span class="tool-link-label">Open Gas Tracker &rarr;</span>
+        </a>
+
+        <a id="toolTicketLink" href="https://ticket.cardeskus.com" class="tool-card">
           <div class="tool-badge badge-mag">50-State AI</div>
           <h3>Ticket Dispute Helper</h3>
           <p>Fight unfair US parking &amp; red-light camera tickets with state-ready letters.</p>
           <span class="tool-link-label">Dispute Ticket &rarr;</span>
-        </a>
-
-        <a id="toolBuyerLink" href="https://cardeskus.com/car-buyer-check" class="tool-card">
-          <div class="tool-badge badge-green">Used Car Audit</div>
-          <h3>Car Buyer VIN &amp; Doc Check</h3>
-          <p>Catch title red flags, hidden repair costs, and dealer traps before buying.</p>
-          <span class="tool-link-label">Run VIN Audit &rarr;</span>
         </a>
       </div>
     </section>
@@ -541,9 +621,20 @@
     </section>
   </main>
 
-  <!-- Official Footer -->
+  <!-- Official Footer with Direct Cross-Site SEO Navigation Buttons -->
   <footer class="site-footer">
     <div class="container">
+      <nav class="eco-nav-wrap" aria-label="Explore All CarDesk US Sites">
+        <div class="eco-nav-title">EXPLORE ALL CARDESK US SITES</div>
+        <div class="eco-btn-row">
+          <a href="https://cardeskus.com" class="eco-btn eco-btn-hub">CarDesk US Hub (All 5 Tools) &rarr;</a>
+          <a href="https://scamcheck.cardeskus.com" class="eco-btn">Toll &amp; DMV Scam Checker</a>
+          <a href="https://gas.cardeskus.com" class="eco-btn">Gas Receipt &amp; MPG Tracker</a>
+          <a href="https://buyercheck.cardeskus.com" class="eco-btn">Used Car BuyerCheck</a>
+          <a href="https://ticket.cardeskus.com" class="eco-btn">Ticket Dispute AI</a>
+        </div>
+      </nav>
+
       <div class="legal-nav">
         <button type="button" class="legal-trigger" data-modal="terms">Terms &amp; Conditions</button>
         <button type="button" class="legal-trigger" data-modal="privacy">Privacy Policy</button>
